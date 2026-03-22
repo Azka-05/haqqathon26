@@ -68,19 +68,23 @@
   transition: 0.25s ease;
 }
 .plus {
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
 
-  border: 1px solid rgba(217, 179, 112, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #d4b07b; // filled beige/gold
+  color: #1f3d2b; // dark plus
+
   font-size: 18px;
-  line-height: 1;
+  font-weight: 600;
 
-  transition: transform 200ms ease;
+  border: none; // remove outline
+  transition: all 0.2s ease;
 }
-
 .plusOpen {
   transform: rotate(45deg); // turns + into an X-ish; or visually like "close"
 }
